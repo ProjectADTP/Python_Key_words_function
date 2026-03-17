@@ -1,20 +1,14 @@
 def max_number(a, b):
-    if a > b:
-        return a
-    elif b > a:
-        return b
-    else:
-        return None
+    if a != b:
+        return a if a > b else b
+    return None
 
 def empty_function():
     pass
 
 def even_numbers(n):
-    count = 0
-    while count <= n:
-        if count % 2 == 0:
-            yield count
-        count += 1
+    for i in range(0, n + 1, 2):
+        yield i
 
 def test_max_number():
     assert max_number(0, 0) is None, "Ошибка: числа должны быть равны"
